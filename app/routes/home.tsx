@@ -31,7 +31,7 @@ const PERSONAL_DETAILS = {
     firstName: "Durgan",
     lastName: "McBroom",
     email: "durganmcbroom@gmail.com",
-    bio: `Hey, I'm Durgan. I'm a first-year student at MIT planning to study Course 6 (Computer science).
+    bio: `Hey, I'm Durgan. I'm a second-year student at MIT studying electrical engineering and physics.
     In my free time, I love developing software, and have worked on many projects throughout the years--mostly 
     focusing on open-sourced APIs/frameworks. Outside of STEM, I love to: play the saxophone and clarinet (at 
     Garfield High School and with MIT FJE); play Ultimate Frisbee (2024 HS state champs / 2x USA HS/club nationals); and cook 
